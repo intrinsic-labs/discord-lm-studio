@@ -250,8 +250,8 @@ export class DiscordBot {
 
       // Convert Discord messages to our format, newest first
       messages.reverse().forEach((msg) => {
-        // Skip bot messages and system messages
-        if (msg.author.bot || msg.system) return;
+        // Skip system messages but KEEP bot messages
+        if (msg.system) return;
 
         // Skip empty messages
         if (!msg.content.trim()) return;
@@ -260,10 +260,10 @@ export class DiscordBot {
           username: msg.author.displayName || msg.author.username,
           content: msg.content,
           timestamp: msg.createdTimestamp,
-          isBot: false,
+          isBot: msg.author.bot,
         });
       });
-
+      //console.log(history);
       return history;
     } catch (error) {
       console.error("Error fetching chat history:", error);

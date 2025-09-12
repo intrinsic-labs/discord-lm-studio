@@ -14,6 +14,11 @@
       "name": "Gemma 3 12b",
       "model": "google/gemma-3-12b",
       "tokenEnvVar": "GEMMA_3_12B_TOKEN"
+    },
+    {
+      "name": "Fatsobot",
+      "model": "qwen3-4b-instruct-2507",
+      "tokenEnvVar": "FATSOBOT_TOKEN"
     }
   ]
 }
