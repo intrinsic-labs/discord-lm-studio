@@ -1,0 +1,19 @@
+{
+  "bots": [
+    {
+      "name": "Qwen3 14b Base",
+      "model": "qwen3-14b-base",
+      "tokenEnvVar": "QWEN_14B_TOKEN"
+    },
+    {
+      "name": "Qwen 1.7b",
+      "model": "qwen3-1.7b-mlx",
+      "tokenEnvVar": "QWEN_1.7B_TOKEN"
+    },
+    {
+      "name": "Gemma 3 12b",
+      "model": "google/gemma-3-12b",
+      "tokenEnvVar": "GEMMA_3_12B_TOKEN"
+    }
+  ]
+}
